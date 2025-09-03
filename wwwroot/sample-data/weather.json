@@ -1,0 +1,347 @@
+﻿[
+  {
+    "date": "2022-01-06",
+    "temperatureC": -8,
+    "summary": "Freezing"
+  },
+  {
+    "date": "2022-01-07",
+    "temperatureC": 23,
+    "summary": "Warm"
+  },
+  {
+    "date": "2022-01-08",
+    "temperatureC": -15,
+    "summary": "Chilly"
+  },
+  {
+    "date": "2022-01-09",
+    "temperatureC": 31,
+    "summary": "Hot"
+  },
+  {
+    "date": "2022-01-10",
+    "temperatureC": 7,
+    "summary": "Cool"
+  },
+  {
+    "date": "2022-01-11",
+    "temperatureC": -3,
+    "summary": "Bracing"
+  },
+  {
+    "date": "2022-01-12",
+    "temperatureC": 19,
+    "summary": "Mild"
+  },
+  {
+    "date": "2022-01-13",
+    "temperatureC": -12,
+    "summary": "Freezing"
+  },
+  {
+    "date": "2022-01-14",
+    "temperatureC": 38,
+    "summary": "Scorching"
+  },
+  {
+    "date": "2022-01-15",
+    "temperatureC": 2,
+    "summary": "Chilly"
+  },
+  {
+    "date": "2022-01-16",
+    "temperatureC": 15,
+    "summary": "Mild"
+  },
+  {
+    "date": "2022-01-17",
+    "temperatureC": -7,
+    "summary": "Freezing"
+  },
+  {
+    "date": "2022-01-18",
+    "temperatureC": 26,
+    "summary": "Balmy"
+  },
+  {
+    "date": "2022-01-19",
+    "temperatureC": -18,
+    "summary": "Freezing"
+  },
+  {
+    "date": "2022-01-20",
+    "temperatureC": 12,
+    "summary": "Cool"
+  },
+  {
+    "date": "2022-01-21",
+    "temperatureC": 34,
+    "summary": "Hot"
+  },
+  {
+    "date": "2022-01-22",
+    "temperatureC": -5,
+    "summary": "Bracing"
+  },
+  {
+    "date": "2022-01-23",
+    "temperatureC": 21,
+    "summary": "Warm"
+  },
+  {
+    "date": "2022-01-24",
+    "temperatureC": -11,
+    "summary": "Chilly"
+  },
+  {
+    "date": "2022-01-25",
+    "temperatureC": 29,
+    "summary": "Warm"
+  },
+  {
+    "date": "2022-01-26",
+    "temperatureC": 4,
+    "summary": "Cool"
+  },
+  {
+    "date": "2022-01-27",
+    "temperatureC": -14,
+    "summary": "Freezing"
+  },
+  {
+    "date": "2022-01-28",
+    "temperatureC": 17,
+    "summary": "Mild"
+  },
+  {
+    "date": "2022-01-29",
+    "temperatureC": 36,
+    "summary": "Sweltering"
+  },
+  {
+    "date": "2022-01-30",
+    "temperatureC": -2,
+    "summary": "Bracing"
+  },
+  {
+    "date": "2022-01-31",
+    "temperatureC": 8,
+    "summary": "Cool"
+  },
+  {
+    "date": "2022-02-01",
+    "temperatureC": 25,
+    "summary": "Balmy"
+  },
+  {
+    "date": "2022-02-02",
+    "temperatureC": -9,
+    "summary": "Freezing"
+  },
+  {
+    "date": "2022-02-03",
+    "temperatureC": 33,
+    "summary": "Hot"
+  },
+  {
+    "date": "2022-02-04",
+    "temperatureC": 1,
+    "summary": "Chilly"
+  },
+  {
+    "date": "2022-02-05",
+    "temperatureC": 18,
+    "summary": "Mild"
+  },
+  {
+    "date": "2022-02-06",
+    "temperatureC": -16,
+    "summary": "Freezing"
+  },
+  {
+    "date": "2022-02-07",
+    "temperatureC": 28,
+    "summary": "Warm"
+  },
+  {
+    "date": "2022-02-08",
+    "temperatureC": 6,
+    "summary": "Cool"
+  },
+  {
+    "date": "2022-02-09",
+    "temperatureC": -4,
+    "summary": "Bracing"
+  },
+  {
+    "date": "2022-02-10",
+    "temperatureC": 22,
+    "summary": "Warm"
+  },
+  {
+    "date": "2022-02-11",
+    "temperatureC": 39,
+    "summary": "Scorching"
+  },
+  {
+    "date": "2022-02-12",
+    "temperatureC": -13,
+    "summary": "Chilly"
+  },
+  {
+    "date": "2022-02-13",
+    "temperatureC": 14,
+    "summary": "Mild"
+  },
+  {
+    "date": "2022-02-14",
+    "temperatureC": 30,
+    "summary": "Hot"
+  },
+  {
+    "date": "2022-02-15",
+    "temperatureC": -1,
+    "summary": "Bracing"
+  },
+  {
+    "date": "2022-02-16",
+    "temperatureC": 16,
+    "summary": "Mild"
+  },
+  {
+    "date": "2022-02-17",
+    "temperatureC": -19,
+    "summary": "Freezing"
+  },
+  {
+    "date": "2022-02-18",
+    "temperatureC": 27,
+    "summary": "Balmy"
+  },
+  {
+    "date": "2022-02-19",
+    "temperatureC": 3,
+    "summary": "Cool"
+  },
+  {
+    "date": "2022-02-20",
+    "temperatureC": -6,
+    "summary": "Chilly"
+  },
+  {
+    "date": "2022-02-21",
+    "temperatureC": 24,
+    "summary": "Warm"
+  },
+  {
+    "date": "2022-02-22",
+    "temperatureC": 37,
+    "summary": "Sweltering"
+  },
+  {
+    "date": "2022-02-23",
+    "temperatureC": -10,
+    "summary": "Freezing"
+  },
+  {
+    "date": "2022-02-24",
+    "temperatureC": 13,
+    "summary": "Cool"
+  },
+  {
+    "date": "2022-02-25",
+    "temperatureC": 32,
+    "summary": "Hot"
+  },
+  {
+    "date": "2022-02-26",
+    "temperatureC": 0,
+    "summary": "Bracing"
+  },
+  {
+    "date": "2022-02-27",
+    "temperatureC": 20,
+    "summary": "Mild"
+  },
+  {
+    "date": "2022-02-28",
+    "temperatureC": -17,
+    "summary": "Freezing"
+  },
+  {
+    "date": "2022-03-01",
+    "temperatureC": 35,
+    "summary": "Sweltering"
+  },
+  {
+    "date": "2022-03-02",
+    "temperatureC": 5,
+    "summary": "Cool"
+  },
+  {
+    "date": "2022-03-03",
+    "temperatureC": -8,
+    "summary": "Chilly"
+  },
+  {
+    "date": "2022-03-04",
+    "temperatureC": 11,
+    "summary": "Cool"
+  },
+  {
+    "date": "2022-03-05",
+    "temperatureC": 26,
+    "summary": "Balmy"
+  },
+  {
+    "date": "2022-03-06",
+    "temperatureC": -15,
+    "summary": "Freezing"
+  },
+  {
+    "date": "2022-03-07",
+    "temperatureC": 18,
+    "summary": "Mild"
+  },
+  {
+    "date": "2022-03-08",
+    "temperatureC": 40,
+    "summary": "Scorching"
+  },
+  {
+    "date": "2022-03-09",
+    "temperatureC": -3,
+    "summary": "Bracing"
+  },
+  {
+    "date": "2022-03-10",
+    "temperatureC": 9,
+    "summary": "Cool"
+  },
+  {
+    "date": "2022-03-11",
+    "temperatureC": 23,
+    "summary": "Warm"
+  },
+  {
+    "date": "2022-03-12",
+    "temperatureC": -12,
+    "summary": "Chilly"
+  },
+  {
+    "date": "2022-03-13",
+    "temperatureC": 31,
+    "summary": "Hot"
+  },
+  {
+    "date": "2022-03-14",
+    "temperatureC": 2,
+    "summary": "Cool"
+  },
+  {
+    "date": "2022-03-15",
+    "temperatureC": -7,
+    "summary": "Freezing"
+  }
+]
